@@ -1,0 +1,17 @@
+# Site Yselio
+
+Site vitrine de **yselio.com** (et yselio.fr, redirigé). HTML/CSS pur, sans outil de compilation.
+
+- `index.html` : contenu (projets, à propos, contact).
+- `style.css` : mise en page (clair/sombre automatique, adapté au téléphone).
+- `site.js` : filtres de la liste des projets.
+- `CNAME` : domaine utilisé par GitHub Pages.
+
+## Ajouter un projet
+Dans `index.html`, copier un bloc `<li data-type="...">` de la liste et changer :
+- `data-type` : `jeu`, `outil` ou `media` (pour les filtres) ;
+- le numéro, le nom, la description, le type affiché ;
+- l'état : `etat-ok` (vert), `etat-cours` (orange), `etat-bientot` (gris).
+
+## Voir en local
+Ouvrir `index.html` dans un navigateur.
