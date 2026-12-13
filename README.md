@@ -5,7 +5,7 @@ Site vitrine de **yselio.com** (et yselio.fr, redirigé). HTML/CSS pur, sans out
 - `index.html` : contenu (projets, à propos, contact).
 - `style.css` : mise en page (clair/sombre automatique, adapté au téléphone).
 - `site.js` : filtres de la liste des projets.
-- Domaine : à brancher (fichier `CNAME` + DNS OVH), voir plus bas.
+- `CNAME` : domaine yselio.com (DNS chez OVH, géré depuis le NAS par `sudo nas-ovh`).
 
 ## Ajouter un projet
 Dans `index.html`, copier un bloc `<li data-type="...">` de la liste et changer :
