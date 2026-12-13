@@ -7,7 +7,7 @@ boutons.forEach((bouton) => {
     const filtre = bouton.dataset.filtre;
     boutons.forEach((b) => b.setAttribute('aria-pressed', String(b === bouton)));
     projets.forEach((p) => {
-      p.hidden = filtre !== 'tous' && p.dataset.type !== filtre;
+      p.hidden = filtre !== 'tous' && !p.dataset.type.split(' ').includes(filtre);
     });
   });
 });
