@@ -11,7 +11,7 @@ Site vitrine de **yselio.com** (et yselio.fr, redirigé). HTML/CSS pur, sans out
 Dans `index.html`, copier un bloc `<li data-type="...">` de la liste et changer :
 - `data-type` : `jeu`, `appli` ou `media` (plusieurs possibles, séparés par un espace) (pour les filtres) ;
 - le numéro, le nom, la description, le type affiché ;
-- l'état : `etat-ok` (vert), `etat-cours` (orange), `etat-bientot` (gris).
+- l'état : `etat-ok` (vert d'eau), `etat-cours` (ocre), `etat-bientot` (gris) ; `data-ref` : P-05, P-06…
 
 ## Voir en local
 Ouvrir `index.html` dans un navigateur.
