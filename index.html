@@ -4,16 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yselio</title>
-  <meta name="description" content="Yselio : jeux vidéo, applications et projets indépendants de Dénez Fauchon.">
+  <meta name="description" content="Yselio : développement web, logiciels et jeux vidéo. L'atelier de Dénez Fauchon.">
+  <meta name="theme-color" content="#1f5d63">
   <link rel="canonical" href="https://yselio.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Yselio">
-  <meta property="og:description" content="Jeux vidéo, applications et autres projets.">
+  <meta property="og:description" content="Développement web, logiciels et jeux vidéo.">
   <meta property="og:url" content="https://yselio.com/">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -29,22 +30,22 @@
 
   <main>
     <section class="intro">
-      <p class="kicker">Atelier indépendant</p>
-      <h1>Du web, des applications,<br>et quelques jeux en chemin.</h1>
-      <p class="lead">Yselio regroupe les projets que je mène : développement web, logiciels, jeux vidéo, médias. La plupart sont en chantier. Tout est listé ici, avec son état réel.</p>
+      <p class="cote">Yselio · atelier de Dénez Fauchon</p>
+      <h1>Développement web, logiciels, et quelques jeux.</h1>
+      <p class="lead">Mon métier, c'est le développement web. Yselio réunit ce que je construis à côté : des applications, des jeux vidéo, des médias. La plupart sont en chantier. Chaque projet est listé ici avec son état réel.</p>
     </section>
 
-    <section id="lustoria" class="marque">
-      <h2>Lustoria</h2>
-      <div class="colonnes">
-        <p class="marque-titre">L'éditeur de logiciels de Yselio.</p>
-        <p>Lustoria publie les jeux et les applications : jeux sur ordinateur, applications Android, petits outils gratuits. Plusieurs projets sont en cours de finition, d'autres attendent encore leur tour.</p>
+    <section id="lustoria" class="lustoria">
+      <p class="cote">Section A · éditeur</p>
+      <div class="deux">
+        <h2>Lustoria</h2>
+        <p>L'éditeur de logiciels de Yselio. Lustoria publie les applications et les jeux : applis Android, petits outils gratuits, jeux sur ordinateur. Plusieurs projets sont en cours de finition, d'autres attendent leur tour.</p>
       </div>
     </section>
 
     <section id="projets" class="projets">
-      <div class="section-head">
-        <h2>Projets</h2>
+      <div class="entete">
+        <p class="cote">Section B · projets</p>
         <p class="filtres" role="group" aria-label="Filtrer les projets">
           <button type="button" data-filtre="tous" aria-pressed="true">Tous</button>
           <button type="button" data-filtre="jeu" aria-pressed="false">Jeux</button>
@@ -53,59 +54,46 @@
         </p>
       </div>
 
-      <!-- Pour ajouter un projet : copier un <li> et changer data-type (jeu, appli, media), le nom, le texte et l'état. -->
-      <ol class="liste">
-        <li data-type="jeu">
-          <span class="num">01</span>
-          <div class="corps">
-            <h3>Everything Tidy Up</h3>
-            <p>Un jeu de rangement et de nettoyage. Le développement continue ; une démo jouable est en train d'être terminée.</p>
-          </div>
-          <span class="type">Jeu vidéo · Lustoria</span>
-          <span class="etat etat-cours">Démo en cours</span>
+      <!-- Pour ajouter un projet : copier un <li>, changer data-ref (P-05…), data-type (jeu, appli, media), le texte et l'état (etat-cours, etat-ok, etat-bientot). -->
+      <ul class="blocs">
+        <li data-ref="P-01" data-type="jeu">
+          <h3>Everything Tidy Up</h3>
+          <p>Un jeu de rangement et de nettoyage. Le développement continue et une démo jouable est en train d'être terminée.</p>
+          <dl><dt>Type</dt><dd>Jeu vidéo</dd><dt>Éditeur</dt><dd>Lustoria</dd><dt>État</dt><dd class="etat etat-cours">Démo en cours</dd></dl>
         </li>
-        <li data-type="appli">
-          <span class="num">02</span>
-          <div class="corps">
-            <h3>Suivi des dates HACCP</h3>
-            <p>Une application gratuite pour suivre les dates des produits en cuisine et ne plus rien laisser passer.</p>
-          </div>
-          <span class="type">Application · Lustoria</span>
-          <span class="etat etat-cours">En finition</span>
+        <li data-ref="P-02" data-type="appli">
+          <h3>Suivi des dates HACCP</h3>
+          <p>Une application gratuite pour suivre les dates des produits en cuisine et ne plus rien laisser passer.</p>
+          <dl><dt>Type</dt><dd>Application</dd><dt>Éditeur</dt><dd>Lustoria</dd><dt>État</dt><dd class="etat etat-cours">En finition</dd></dl>
         </li>
-        <li data-type="appli jeu">
-          <span class="num">03</span>
-          <div class="corps">
-            <h3>Jeux de grille</h3>
-            <p>Une application Android qui réunit des jeux de grille, à reprendre en quelques minutes.</p>
-          </div>
-          <span class="type">Android · Lustoria</span>
-          <span class="etat etat-cours">En finition</span>
+        <li data-ref="P-03" data-type="appli jeu">
+          <h3>Jeux de grille</h3>
+          <p>Une application Android qui réunit des jeux de grille, à reprendre en quelques minutes.</p>
+          <dl><dt>Type</dt><dd>Android</dd><dt>Éditeur</dt><dd>Lustoria</dd><dt>État</dt><dd class="etat etat-cours">En finition</dd></dl>
         </li>
-        <li data-type="media">
-          <span class="num">04</span>
-          <div class="corps">
-            <h3>Yselio Media</h3>
-            <p>Vidéos, articles et coulisses des projets. Rien de publié pour l'instant.</p>
-          </div>
-          <span class="type">Média</span>
-          <span class="etat etat-bientot">Bientôt</span>
+        <li data-ref="P-04" data-type="media">
+          <h3>Yselio Media</h3>
+          <p>Vidéos, articles et coulisses des projets. Rien de publié pour l'instant.</p>
+          <dl><dt>Type</dt><dd>Média</dd><dt>Éditeur</dt><dd>Yselio</dd><dt>État</dt><dd class="etat etat-bientot">Bientôt</dd></dl>
         </li>
-      </ol>
+      </ul>
     </section>
 
     <section id="a-propos" class="apropos">
-      <h2>À propos</h2>
-      <div class="colonnes">
-        <p>Je m'appelle Dénez Fauchon. Mon métier, c'est le développement informatique, surtout le développement web. À côté, je touche à d'autres choses : le jeu vidéo, les applications, l'automatisation du quotidien.</p>
-        <p>Yselio est le nom sous lequel je réunis ces projets, en attendant d'en faire une entreprise. Je préfère montrer ce qui existe vraiment plutôt que promettre ce qui n'existe pas encore.</p>
+      <p class="cote">Section C · à propos</p>
+      <div class="deux">
+        <h2>Dénez Fauchon</h2>
+        <div class="texte">
+          <p>Mon métier, c'est le développement informatique, surtout le développement web. À côté, je touche à d'autres choses : le jeu vidéo, les applications, l'automatisation du quotidien.</p>
+          <p>Yselio est le nom sous lequel je réunis ces projets, en attendant d'en faire une entreprise. Je préfère montrer ce qui existe vraiment plutôt que promettre ce qui n'existe pas encore.</p>
+        </div>
       </div>
     </section>
 
     <section id="contact" class="contact">
-      <h2>Contact</h2>
+      <p class="cote">Section D · contact</p>
       <p>Une question, une proposition, un retour sur un projet :</p>
-      <p><a class="mail" href="mailto:contact@yselio.com">contact@yselio.com</a></p>
+      <a class="mail" href="mailto:contact@yselio.com">contact@yselio.com</a>
     </section>
   </main>
 
