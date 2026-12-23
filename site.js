@@ -39,7 +39,7 @@ async function ouvrir() {
     tranches.map((t) => `<div><i style="background:#${t}"></i>#${t}</div>`).join('');
 }
 
-// Taper « yselio » n'importe où sur la page ouvre aussi le panneau
+// Taper « yselio » n'importe où sur la page ouvre le panneau
 let frappe = '';
 document.addEventListener('keydown', (e) => {
   if (e.key.length !== 1 || e.target.closest('input, textarea')) return;
