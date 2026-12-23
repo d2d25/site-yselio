@@ -37,6 +37,9 @@ async function ouvrir() {
     tranches.map((t) => `<span style="background:#${t}">${t}</span>`).join('') + h.slice(30);
   document.getElementById('nuances').innerHTML =
     tranches.map((t) => `<div><i style="background:#${t}"></i>#${t}</div>`).join('');
+  const reste = h.slice(30);
+  document.getElementById('reste').innerHTML =
+    reste.match(/../g).map((o) => `<span style="background:var(--texte)">${o}</span>`).join(' ');
 }
 
 // Taper « yselio » n'importe où sur la page ouvre le panneau

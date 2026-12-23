@@ -64,7 +64,8 @@ a { color: inherit; }
   padding-bottom: 1.5rem;
   border-bottom: 1px solid var(--trait);
 }
-.logo { font: 700 1.25rem/1 var(--titre); text-decoration: none; letter-spacing: 0.01em; }
+.logo { font: 700 1.25rem/1 var(--titre); text-decoration: none; letter-spacing: 0.01em; display: inline-flex; align-items: center; gap: 0.6rem; }
+.logo img { width: 34px; height: 34px; display: block; }
 .top nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .top nav a {
   font: 500 0.75rem/1 var(--mono);
@@ -221,6 +222,9 @@ h2 { font: 700 clamp(1.75rem, 4vw, 2.5rem)/1.1 var(--titre); letter-spacing: -0.
 .nuances { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.5rem; margin: 0 0 1.25rem; }
 .nuances div { display: grid; gap: 0.35rem; font: 500 0.75rem/1.3 var(--mono); color: var(--texte); min-width: 0; }
 .nuances i { display: block; aspect-ratio: 1; max-width: 100%; }
+.forme-logo { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 1.25rem; align-items: center; }
+.forme-logo img { width: 120px; height: 120px; }
+.forme-logo .hash { margin: 0; }
 .empreinte form { position: absolute; top: 0.5rem; right: 0.75rem; margin: 0; }
 .empreinte button { background: none; border: 0; color: var(--c3); font: 400 1.5rem/1 var(--titre); cursor: pointer; padding: 0.25rem; }
 .empreinte button:hover { color: var(--texte); }

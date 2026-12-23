@@ -20,3 +20,6 @@ Ouvrir `index.html` dans un navigateur.
 Les 5 couleurs sont les 30 premiers caractères de `sha256("yselio")`, par tranches de 6 :
 `#18808f #2d75a9 #bc99c2 #e7a071 #ec835c` (variables `--c1` à `--c5` dans `style.css`). Le fond est `--c1` assombrie.
 Sur le site : clic sur les 5 petits carrés du pied de page, ou taper « yselio » au clavier. Message aussi dans la console.
+
+## Logo
+`logo.svg` : 17 rayons, un par octet des 34 derniers caractères de `sha256("yselio")` (`d37a63d171dfaaf3a6ea80fdf0b9356c27`) ; longueur = valeur de l'octet (16 + v/255 × 28 sur un cercle de 100), départ à 10 du centre, épaisseur 4,5 ; couleurs = les 5 couleurs du site dans l'ordre. `favicon.svg` = même dessin sur un carré #0a3239.
