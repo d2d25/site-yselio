@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yselio</title>
   <meta name="description" content="Yselio : développement web, logiciels et jeux vidéo. L'atelier de Dénez Fauchon.">
-  <meta name="theme-color" content="#1f5d63">
+  <meta name="theme-color" content="#0a3239">
   <link rel="canonical" href="https://yselio.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Yselio">
@@ -99,8 +99,21 @@
 
   <footer class="bas">
     <span>© <span id="annee">2026</span> Yselio</span>
+    <button class="palette" type="button" aria-label="D'où viennent les couleurs du site ?" title="?">
+      <i style="background:#18808f"></i><i style="background:#2d75a9"></i><i style="background:#bc99c2"></i><i style="background:#e7a071"></i><i style="background:#ec835c"></i>
+    </button>
     <span>yselio.com · yselio.fr</span>
   </footer>
+
+  <dialog class="empreinte" id="empreinte" aria-labelledby="empreinte-titre">
+    <h2 id="empreinte-titre">D'où viennent ces couleurs ?</h2>
+    <p>Elles ne sont pas choisies à l'œil. Le mot <code>yselio</code> passe dans l'algorithme SHA-256, celui qui sert à vérifier l'intégrité d'un fichier. Il en sort une empreinte de 64 caractères, calculée ici, en direct, par ton navigateur :</p>
+    <p class="hash" id="hash">calcul…</p>
+    <p>Les 30 premiers caractères, découpés par tranches de 6, donnent 5 codes couleur. Ce sont les couleurs du site.</p>
+    <div class="nuances" id="nuances"></div>
+    <p>Le fond est la première, assombrie pour que le texte reste lisible. Change une seule lettre du mot et toute la palette change.</p>
+    <form method="dialog"><button type="submit">Fermer</button></form>
+  </dialog>
 
   <script src="site.js" defer></script>
 </body>
