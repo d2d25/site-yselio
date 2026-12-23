@@ -36,10 +36,8 @@ async function ouvrir() {
   document.getElementById('hash').innerHTML =
     tranches.map((t) => `<span style="background:#${t}">${t}</span>`).join('') + h.slice(30);
   document.getElementById('nuances').innerHTML =
-    tranches.map((t, i) => `<div><i style="background:#${t}"></i><b>#${t}</b>caractères ${i * 6 + 1}–${i * 6 + 6}</div>`).join('');
+    tranches.map((t) => `<div><i style="background:#${t}"></i>#${t}</div>`).join('');
 }
-
-document.querySelector('.palette')?.addEventListener('click', ouvrir);
 
 // Taper « yselio » n'importe où sur la page ouvre aussi le panneau
 let frappe = '';
